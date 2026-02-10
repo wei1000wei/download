@@ -1,0 +1,1 @@
+(async()=>{await import(chrome.runtime.getURL("assets/src/contentscripts/ContentScript-1d254f47.js"))})();
